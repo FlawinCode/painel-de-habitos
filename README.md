@@ -2,7 +2,7 @@
 
 Painel diário de hábitos com mecânicas de jogo (XP, níveis, sequências) para reforçar constância — pensado para funcionar bem com TDAH, priorizando feedback visual imediato a cada hábito marcado.
 
-**[Ver demo ao vivo](#)** — *substitua pelo link do GitHub Pages depois de publicar*
+**[Ver demo ao vivo](https://flawincode.github.io/painel-de-habitos/)**
 
 ## Funcionalidades
 
